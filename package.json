@@ -1,0 +1,21 @@
+{
+  "name": "portfolio-japhet-kalume",
+  "version": "1.0.0",
+  "description": "Portfolio professionnel de Japhet Kalume - Développeur Web Full Stack",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "deploy:netlify": "netlify deploy --prod",
+    "deploy:vercel": "vercel --prod"
+  },
+  "keywords": [
+    "portfolio",
+    "web-developer",
+    "full-stack",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Japhet Kalume",
+  "license": "MIT"
+}
